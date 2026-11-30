@@ -1,0 +1,1 @@
+Add the four official product photographs here using exactly these filenames:\n- hair-growth-serum.png\n- underarm-roll-on.png\n- niacinamide-body-lotion.png\n- body-wash.png\n
